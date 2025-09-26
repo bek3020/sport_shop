@@ -1,0 +1,42 @@
+.categories {
+  padding: 2rem;
+  text-align: center;
+
+  h3 {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+  }
+
+  .categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 3fr));
+    gap: 60px;
+    flex-wrap: wrap;
+    .category {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      padding: 1rem;
+      transition: transform 0.3s ease;
+
+      &:hover {
+        transform: translateY(-5px);
+      }
+
+      img {
+        max-height: 120px;
+        margin-bottom: 0.5rem;
+      }
+
+      h4 {
+        margin: 0.5rem 0;
+        font-size: 1.2rem;
+      }
+
+      p {
+        font-size: 0.9rem;
+        color: #666;
+      }
+    }
+  }
+}
